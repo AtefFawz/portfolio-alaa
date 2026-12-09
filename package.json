@@ -1,0 +1,27 @@
+{
+  "name": "alaa-abdelkhalek-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "الموقع المهني للأستاذ علاء عبدالخالق خليل — محامٍ وباحث قانوني",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "next": "16.0.10",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "baseline-browser-mapping": "^2.11.43",
+    "typescript": "^5.9.0"
+  }
+}
